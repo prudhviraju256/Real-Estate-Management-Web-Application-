@@ -1,0 +1,50 @@
+body{
+    background-image: url("2.jpg");
+    font-family: Arial, Helvetica, sans-serif;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height:100%;
+    align-items: center;
+    margin-left: 30%;
+   
+  }
+
+  #div1{
+  
+    height:80%;
+    background-color: white;
+    border: 10px solid green;
+    border-radius: 15px;
+    padding: 45px;
+    margin-top: 3%;
+    width:35%;
+    justify-content: center;
+
+  }
+
+  div{
+    margin: bottom 25px;
+  }
+    
+    
+
+  input{
+         
+         padding: 10px;
+         border-radius: 5px;
+         border:2px solid blueviolet;
+        
+  }
+
+  input[type="submit"]:hover
+   {
+       background-color: aquamarine;
+       transform: scale(1.05);
+   }
+   input[type="reset"]:hover
+   {
+       background-color: rgb(127, 161, 255);
+       transform: scale(1.05);
+   }
+   
